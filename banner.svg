@@ -18,7 +18,7 @@
   <rect x="0.5" y="0.5" width="999" height="259" rx="18" fill="none" stroke="#242826"/>
 
   <text x="60" y="88" font-family="'SF Mono','JetBrains Mono',Consolas,monospace" font-size="18" fill="#3EB489">&gt; hello, world_</text>
-  <text x="60" y="150" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="62" font-weight="700" fill="#F2F5F4">I'm <tspan fill="url(#mint)">tejjgv</tspan></text>
+  <text x="60" y="150" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="62" font-weight="700" fill="#F2F5F4">I'm <tspan fill="url(#mint)">tejeswar</tspan></text>
   <text x="62" y="195" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="22" fill="#8C9A95">Full-stack developer · Automation · AI tinkerer</text>
 
   <g transform="translate(790 60)" fill="none" stroke="url(#mint)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
